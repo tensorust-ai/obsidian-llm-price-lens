@@ -1,0 +1,2 @@
+.llm-price-lens-caption { color: var(--text-muted); font-size: var(--font-ui-small); }
+.llm-price-lens-table td:nth-child(n + 3), .llm-price-lens-table th:nth-child(n + 3) { text-align: right; }
