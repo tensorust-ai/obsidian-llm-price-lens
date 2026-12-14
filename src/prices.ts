@@ -74,7 +74,8 @@ export function find(t: Table, q: string): Model[] {
   const k = norm(q);
   if (!k) return [];
   const hits = t.models.filter((m) => {
-    const ids = [m.model, ...m.aliases].map(norm);
+    const raw = [m.model, ...m.aliases].map(norm);
+    const ids = [...raw, ...raw.filter((s) => /-\d{8}$/.test(s)).map((s) => s.replace(/-\d{8}$/, ""))];
     return ids.includes(k) || ids.some((id) => id.slice(id.lastIndexOf("/") + 1) === k) || norm(m.name) === k;
   });
   return hits.sort(

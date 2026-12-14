@@ -34,3 +34,7 @@ test("formatting and links", () => {
   assert.strictEqual(P.proUrl(), "https://prices.tensorust.com/?channel=obsidian");
   assert.match(P.markdownTable(P.find(t, "claude-opus-4-5")[0]), /\| Input \| \$\d/);
 });
+
+test("dated ids resolve", () => {
+  assert.strictEqual(P.find(t, "claude-sonnet-4-5")[0].provider, "anthropic");
+});

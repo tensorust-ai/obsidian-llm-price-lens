@@ -1,7 +1,7 @@
 {
   "id": "llm-price-lens",
   "name": "LLM Price Lens",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.5.0",
   "description": "Price LLM workloads in your notes: per-token prices for 600+ models and cost tables from token counts.",
   "author": "Tensorust",
